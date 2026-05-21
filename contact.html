@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact CJ Landscapes - get a free quote for your driveway, patio or landscaping project in London.">
+  <title>Contact - CJ Landscapes</title>
+  <link href='https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap' rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <nav>
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        CJ Landscapes
+        <small>London</small>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="btn-quote active">Get a Quote</a></li>
+      </ul>
+    </div>
+    <button class="hamburger" onclick="this.classList.toggle('open'); document.querySelector('.nav-links').classList.toggle('show')">
+  <span></span><span></span><span></span>
+</button>
+  </nav>
+
+  <div class="page-header">
+    <h1>Get a Free Quote</h1>
+    <p>Fill in the form and we will get back to you within 24 hours</p>
+  </div>
+
+  <div class="section">
+    <div class="container">
+      <div class="contact-layout">
+
+        <!-- Quote form -->
+        <div>
+          <h2 style="margin-bottom:40px; font-size:1.8rem;">Quote request form</h2>
+
+          <form action="#" method="post">
+
+            <div class="form-group">
+              <label for="name">Full name *</label>
+              <input type="text" id="name" name="name" placeholder="Your full name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone number *</label>
+              <input type="tel" id="phone" name="phone" placeholder="e.g. 07000 000 000" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email address *</label>
+              <input type="email" id="email" name="email" placeholder="e.g. yourname@email.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="service">Type of work</label>
+              <select id="service" name="service">
+                <option value="">Please select...</option>
+                <option value="block-paving">Block paving driveway</option>
+                <option value="resin">Slabbing</option>
+                <option value="tarmac">Porcelain tiling</option>
+                <option value="patio">Driveway repairs</option>
+                <option value="landscaping">Garden landscaping</option>
+                <option value="walls">Artificial grass</option>
+                <option value="dropped-kerb">Fencing</option>
+                <option value="cleaning">Groundwork and construction</option>
+                <option value="other">Other / not sure</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="postcode">Your postcode or area *</label>
+              <input type="text" id="postcode" name="postcode" placeholder="e.g. CR0 or Croydon" required>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Tell us about your project</label>
+              <textarea id="message" name="message" placeholder="Describe what you are looking for."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-green" style="width:100%; font-size:1rem; padding:12px;">
+              Send enquiry &rarr;
+            </button>
+
+            <p class="form-note">* Required fields. Your details will only be used to respond to your enquiry and will not be passed on to any third parties.</p>
+
+          </form>
+        </div>
+
+        <!-- Contact info -->
+        <div class="contact-info">
+          <h3>Contact details</h3>
+
+          <div class="contact-row">
+            <span aria-hidden="true">&#128222;</span>
+            <div>
+              <p><a href="tel:07000000000">07000 000000</a></p>
+              <small style="color:#666;">Mon-Fri 7am-7pm, Sat 8am-8pm</small>
+            </div>
+          </div>
+
+          <div class="contact-row">
+            <span aria-hidden="true">&#128232;</span>
+            <div>
+              <p><a href="mailto:info@cjlandscapes.co.uk">info@cjlandscapes.co.uk</a></p>
+              <small style="color:#666;">We aim to reply within 24 hours</small>
+            </div>
+          </div>
+
+          <div class="contact-row">
+            <span aria-hidden="true">&#128205;</span>
+            <div>
+              <p>London</p>
+              <small style="color:#666;">Westminister, Soho, Paddington, Victoria and surrounding areas.</small>
+            </div>
+          </div>
+
+          <hr style="border:none; border-top:1px solid #ddd; margin:18px 0;">
+
+          <h4 style="margin-bottom:10px; font-size:0.95rem; color:#1a3d2d;">Opening hours</h4>
+          <p style="font-size:0.9rem; margin-bottom:4px;">Monday - Friday: 7am - 7pm</p>
+          <p style="font-size:0.9rem; margin-bottom:4px;">Saturday: 8am - 8pm</p>
+          <p style="font-size:0.9rem; color:#666;">Sunday: Closed</p>
+
+          <div style="margin-top:20px; background:#e8f0eb; border-radius:4px; padding:14px; font-size:0.85rem; color:#1a3d2d; text-align:center;">
+            &#128205; Service area: London<br>
+            <small style="color:#555;"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d317716.60655441246!2d-0.43125369416780596!3d51.52860699848315!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47d8a00baf21de75%3A0x52963a5addd52a99!2sLondon!5e0!3m2!1sen!2suk!4v1779009351934!5m2!1sen!2suk" width="450" height="290" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></small>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-col">
+        <span class="footer-logo">CJ Landscapes</span>
+        <p>Paving and landscaping across London since 2018.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Pages</h4>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <a href="services.html">Block paving</a>
+        <a href="services.html">Porcelain tiling</a>
+        <a href="services.html">Garden work</a>
+        <a href="services.html">Construction</a>
+        <a href="services.html">Landscaping</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p>07000 000000</p>
+        <p>info@cjlandscapes.co.uk</p>
+        <p>Mon-Fri: 7am-7pm</p>
+        <p>Sat: 8am-8pm</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 CJ Landscapes. All rights reserved.</span>
+      <span>London</span>
+    </div>
+  </footer>
+
+</body>
+</html>
